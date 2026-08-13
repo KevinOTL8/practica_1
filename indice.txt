@@ -1,0 +1,1 @@
+Git es un sistema de control de versiones distribuido y gratuito que permite registrar los cambios realizados en el código fuente de un proyecto, facilitando el trabajo en equipo, el control del historial de modificaciones y la recuperación de versiones anteriores.
